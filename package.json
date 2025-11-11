@@ -1,0 +1,13 @@
+{
+  "name": "video-forward-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that forwards video URLs to a designated video room.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "fs-extra": "^11.2.0"
+  }
+}
